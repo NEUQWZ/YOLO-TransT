@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and outputs
+logs/
+runs/
+outputs/
+results/
+*.log
+
+# Datasets
+data/
+dataset/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# System files
+.DS_Store
+Thumbs.db
